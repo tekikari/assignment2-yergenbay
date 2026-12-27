@@ -1,0 +1,26 @@
+{
+  "name": "assignment2-yergenbay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Assignment 2 - the Assignment 1 contacts API rebuilt with Express 5 in an MVC structure (variant 8)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mvc",
+    "middleware",
+    "assignment"
+  ],
+  "author": "Yergenbay Dias (SE-2532)",
+  "license": "MIT"
+}
